@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+aiosqlite
+pydantic
+qrcode[pil]
+pytest
+pytest-asyncio
+pytest-cov
+httpx
